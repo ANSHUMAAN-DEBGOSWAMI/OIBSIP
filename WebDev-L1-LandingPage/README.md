@@ -1,31 +1,46 @@
-# OIBSIP - Task 1: Landing Page
+# Oasis Infobyte Internship
 
-## 📌 Project Overview
-This project is a responsive landing page developed as part of the Oasis Infobyte Web Development & Designing Internship.
+## Web Development & Designing
 
-The website is built using HTML5 and CSS3 and showcases a modern AI productivity platform named FocusAI.
+### Level 1 - Task 1: Landing Page
 
-## 🚀 Features
-- Sticky Navigation Bar
-- Hero Section
-- Features Section
-- About Section
-- Testimonials
-- Contact Footer
-- Responsive Design
-- Smooth Scrolling Navigation
+## Objective
 
-## 🛠 Technologies Used
+The objective of this project is to design and develop a responsive landing page using HTML and CSS. The page demonstrates modern web design principles with a clean layout and responsive structure.
+
+## Technologies Used
+
 - HTML5
 - CSS3
 
-## 📁 Folder Structure
+## Features
+
+- Responsive design
+- Sticky navigation bar
+- Hero section
+- Features section
+- About section
+- Contact section
+- Footer
+- Mobile-friendly layout
+
+## Project Structure
+
 ```
-Task1-LandingPage/
+WebDev-L1-LandingPage/
 │── index.html
 │── style.css
-│── README.md
+└── README.md
 ```
 
-## 👨‍💻 Author
-ANSHUMAAN DEBGOSWAMI
+## Live Demo
+
+https://anshumaan-debgoswami.github.io/OIBSIP/WebDev-L1-LandingPage/
+
+## GitHub Repository
+
+https://github.com/ANSHUMAAN-DEBGOSWAMI/OIBSIP
+
+## Author
+
+**Anshumaan Debgoswami**
