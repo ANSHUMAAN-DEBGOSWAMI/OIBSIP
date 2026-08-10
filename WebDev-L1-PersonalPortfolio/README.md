@@ -45,91 +45,99 @@ WebDev-L1-PersonalPortfolio/
 ├── script.js
 └── README.md
 
-📌 Projects
-1. Landing Page
+## 📌 Projects
+
+### 1. Landing Page
 
 A responsive landing page created using HTML5 and CSS3.
 
-Technologies Used:
+**Technologies Used:**
 
-HTML5
-CSS3
-Responsive Design
+- HTML5
+- CSS3
+- Responsive Design
 
-GitHub Repository:
+**GitHub Repository:**
+
 https://github.com/ANSHUMAAN-DEBGOSWAMI/OIBSIP/tree/main/WebDev-L1-LandingPage
 
-Live Demo:
+**Live Demo:**
+
 https://anshumaan-debgoswami.github.io/OIBSIP/WebDev-L1-LandingPage/
 
-2. Temperature Converter
+---
+
+### 2. Temperature Converter
 
 An interactive temperature converter that converts values between Celsius, Fahrenheit, and Kelvin. The application also includes input validation and absolute-zero error handling.
 
-Technologies Used:
+**Technologies Used:**
 
-HTML5
-CSS3
-JavaScript
+- HTML5
+- CSS3
+- JavaScript
 
-GitHub Repository:
+**GitHub Repository:**
+
 https://github.com/ANSHUMAAN-DEBGOSWAMI/OIBSIP/tree/main/WebDev-L1-TemperatureConverter
 
-Live Demo:
+**Live Demo:**
+
 https://anshumaan-debgoswami.github.io/OIBSIP/WebDev-L1-TemperatureConverter/
 
-📱 Responsive Design
+---
+
+## 📱 Responsive Design
 
 The portfolio is designed to provide a consistent user experience across different screen sizes, including:
 
-Desktop
-Laptop
-Tablet
-Mobile devices
+- Desktop
+- Laptop
+- Tablet
+- Mobile devices
 
 CSS Grid, Flexbox, media queries, and responsive sizing techniques are used to create the responsive layout.
 
-🧭 Navigation
+## 🧭 Navigation
 
 The website includes navigation links to:
 
-Home
-About
-Skills
-Projects
-Contact
+- Home
+- About
+- Skills
+- Projects
+- Contact
 
-Smooth scrolling is implemented to provide easy navigation between sections.
+Smooth scrolling is implemented for navigation between sections.
 
-🚀 How to Run Locally
-Clone or download the repository.
-Open the WebDev-L1-PersonalPortfolio folder.
-Open index.html in a web browser.
-Use the navigation bar to explore the different sections.
-Open the project links in the Projects section to view the completed projects.
-🌐 Live Demo
+## 🚀 How to Run Locally
 
-GitHub Pages:
+1. Clone or download the repository.
+2. Open the `WebDev-L1-PersonalPortfolio` folder.
+3. Open `index.html` in a web browser.
+4. Use the navigation bar to explore the different sections.
+5. Open the project links in the Projects section to view the completed projects.
+
+## 🌐 Live Demo
+
+**GitHub Pages:**
 
 https://anshumaan-debgoswami.github.io/OIBSIP/WebDev-L1-PersonalPortfolio/
 
-👨‍💻 Author
+## 👨‍💻 Author
 
-Anshumaan Debgoswami
+**Anshumaan Debgoswami**
 
 B.Tech Computer Science Engineering Student
 
-Web Development & Designing Intern
-Oasis Infobyte
+Web Development & Designing Intern at **Oasis Infobyte**
 
-📌 Internship Information
+## 📌 Internship Information
 
-Track: Web Development & Designing
-Level: Level 1
-Task: Task 2 – Personal Portfolio
-Organization: Oasis Infobyte
+**Organization:** Oasis Infobyte
 
+**Track:** Web Development & Designing
 
+**Level:** Level 1
 
-https://anshumaan-debgoswami.github.io/OIBSIP/WebDev-L1-PersonalPortfolio/`
-
+**Task:** Task 2 – Personal Portfolio
